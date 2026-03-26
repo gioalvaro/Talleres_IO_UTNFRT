@@ -120,10 +120,7 @@ Talleres_IO_UTNFRT/
 ├── 07_Taller_Multiobjetivo/
 ├── 08_Taller_Inventarios/
 ├── 09_Taller_Pronosticos/
-└── GUIAS_TEORICAS/
-    ├── Programacion_Lineal_Fundamentos.pdf
-    ├── Guia_Transporte_Asignacion_PLE.pdf
-    └── (más guías...)
+└── 
 ```
 
 ---
