@@ -2,9 +2,9 @@
 ## Universidad Tecnológica Nacional — Facultad Regional Tucumán
 
 **Coordinadores de Cátedra:**
-- Profesor Álvaro (Responsable técnico-pedagógico)
-- Profesora Cristina Rojas
 - Dra. Guadalupe Gramajo
+- Ing. Álvaro Fraga
+- Ing. Cristina Rojas
 
 ---
 
