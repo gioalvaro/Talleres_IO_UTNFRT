@@ -1,0 +1,8 @@
+Parametro,Valor,Unidad
+Demanda_anual_D,3650,unidades/anio
+Desv_demanda_diaria_sigma,5,unidades/dia
+Lead_time_L,5,dias
+Costo_pedido_K,75,$/pedido
+Costo_mantenimiento_h,12,$/unidad/anio
+Costo_faltante_p,50,$/unidad
+Nivel_servicio_SLM1,0.98,probabilidad

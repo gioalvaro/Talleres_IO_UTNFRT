@@ -1,0 +1,15 @@
+Desde,Hasta,Costo,Tipo_Nodo,Oferta_o_Capacidad
+Mina_1,Procesadora_A,8,Origen,1000
+Mina_1,Procesadora_B,12,Origen,1000
+Mina_2,Procesadora_A,10,Origen,800
+Mina_2,Procesadora_B,6,Origen,800
+Mina_3,Procesadora_A,7,Origen,600
+Mina_3,Procesadora_B,9,Origen,600
+Procesadora_A,Fundicion_1,5,Trasbordo1,
+Procesadora_A,Fundicion_2,8,Trasbordo1,
+Procesadora_B,Fundicion_1,6,Trasbordo1,
+Procesadora_B,Fundicion_2,4,Trasbordo1,
+Fundicion_1,Mercado_X,3,Trasbordo2,
+Fundicion_1,Mercado_Y,7,Trasbordo2,
+Fundicion_2,Mercado_X,9,Trasbordo2,
+Fundicion_2,Mercado_Y,2,Trasbordo2,

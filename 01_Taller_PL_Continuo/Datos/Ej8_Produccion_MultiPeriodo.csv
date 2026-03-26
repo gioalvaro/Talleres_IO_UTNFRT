@@ -1,0 +1,5 @@
+Periodo,Mes,Demanda,Costo_Produccion,Costo_Inventario,Capacidad_Max
+1,Enero,400,15,2,5000
+2,Febrero,600,15,2,5000
+3,Marzo,500,15,2,5000
+4,Abril,700,15,2,5000

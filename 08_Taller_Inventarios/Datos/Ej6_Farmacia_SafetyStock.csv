@@ -1,0 +1,7 @@
+Parametro,Valor,Unidad
+Demanda_media_D,200,cajas/semana
+Desv_demanda_sigma_d,30,cajas/semana
+Lead_time_L,2,semanas
+Costo_pedido_K,100,$/pedido
+Costo_mantenimiento_h,5,$/caja/anio
+Nivel_servicio_alpha,0.95,probabilidad

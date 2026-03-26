@@ -1,0 +1,5 @@
+Restriccion,Camisas_x1,Pantalones_x2,Vestidos_x3,Tipo,RHS
+Corte_hrs,2,1.5,3,<=,300
+Costura_hrs,3,2,2.5,<=,400
+Tela_m2,4,3,5,<=,500
+Demanda_Camisas,1,0,0,<=,80

@@ -1,0 +1,4 @@
+Nutriente,Carne_x1,Leche_x2,Huevos_x3,Legumbres_x4,Tipo,RHS
+Proteina_g,10,4,8,2,>=,40
+Calcio_mg,2,5,3,6,>=,25
+Calorias,300,200,350,250,<=,2000

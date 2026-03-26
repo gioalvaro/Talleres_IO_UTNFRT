@@ -1,0 +1,5 @@
+Recurso,Lote_A_x1,Lote_B_x2,Lote_C_x3,Lote_D_x4,Tipo,RHS
+Materia_Prima_kg,3,5,2,4,<=,600
+Maquina_A_hrs,2,1,4,3,<=,480
+Maquina_B_hrs,4,3,1,2,<=,400
+Almacen_m2,1,2,1,3,<=,300

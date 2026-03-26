@@ -1,0 +1,12 @@
+Producto,Demanda_anual,Costo_unitario,Costo_pedido,Lead_time_dias,Desv_demanda_semanal,Tipo_demanda
+Aceite_oliva,2400,180,120,7,15,deterministica
+Pan_lactal,18000,8,30,1,40,probabilistica
+Vino_premium,600,350,200,14,10,deterministica
+Leche,26000,12,25,2,60,probabilistica
+Jamon,3600,90,80,5,20,probabilistica
+Servilletas,15000,3,20,3,8,deterministica
+
+Parametros_generales
+Tasa_mantenimiento_i,0.22,fraccion_anual
+Dias_habiles_anio,360,dias
+Nivel_servicio_alpha,0.97,probabilidad

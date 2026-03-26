@@ -1,0 +1,14 @@
+Demanda_diaria,Frecuencia
+80,5
+90,8
+100,15
+110,20
+120,25
+130,15
+140,8
+150,4
+
+Parametros
+Precio_venta,12,$/unidad
+Costo_produccion,5,$/unidad
+Valor_salvamento,2,$/unidad

@@ -1,0 +1,11 @@
+Desde,Hasta,Costo,Tipo_Nodo,Oferta
+Granja_1,Silo_A,5,Origen,800
+Granja_1,Silo_B,8,Origen,800
+Granja_2,Silo_A,6,Origen,600
+Granja_2,Silo_B,4,Origen,600
+Silo_A,Molino_1,7,Trasbordo,
+Silo_A,Molino_2,3,Trasbordo,
+Silo_A,Molino_3,9,Trasbordo,
+Silo_B,Molino_1,4,Trasbordo,
+Silo_B,Molino_2,8,Trasbordo,
+Silo_B,Molino_3,5,Trasbordo,

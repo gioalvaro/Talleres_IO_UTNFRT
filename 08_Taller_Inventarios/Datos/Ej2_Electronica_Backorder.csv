@@ -1,0 +1,6 @@
+Parametro,Valor,Unidad
+Demanda_anual_D,5000,unidades/anio
+Costo_pedido_K,200,$/pedido
+Costo_unitario_c,40,$/unidad
+Costo_mantenimiento_h,8,$/unidad/anio
+Costo_backorder_p,25,$/unidad/anio

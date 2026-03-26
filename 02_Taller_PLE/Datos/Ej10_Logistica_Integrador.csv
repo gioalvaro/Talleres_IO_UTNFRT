@@ -1,0 +1,6 @@
+Centro,Costo_Fijo_Miles,Costo_Variable,Capacidad,Personal_Necesario,Tipo_Variables
+Centro_Norte,350,18,800,22,Binaria_y+Entera_x
+Centro_Sur,280,15,600,20,Binaria_y+Entera_x
+Centro_Este,420,22,1000,25,Binaria_y+Entera_x
+Centro_Oeste,300,16,700,21,Binaria_y+Entera_x
+Centro_Central,500,25,1200,28,Binaria_y+Entera_x

@@ -1,0 +1,5 @@
+Linea,Costo_Fijo_Miles,Costo_Variable_Unidad,Capacidad_Max,Tipo_Variables
+Linea_1,150,25,500,Binaria_y1+Continua_x1
+Linea_2,200,30,700,Binaria_y2+Continua_x2
+Linea_3,180,28,600,Binaria_y3+Continua_x3
+Linea_4,250,35,800,Binaria_y4+Continua_x4

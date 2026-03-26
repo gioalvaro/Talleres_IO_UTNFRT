@@ -1,0 +1,6 @@
+Parametro,Valor,Unidad
+Demanda_anual_D,6000,sillas/anio
+Tasa_produccion_P,20000,sillas/anio
+Costo_setup_K,500,$/corrida
+Costo_unitario_c,35,$/silla
+Costo_mantenimiento_h,7,$/silla/anio

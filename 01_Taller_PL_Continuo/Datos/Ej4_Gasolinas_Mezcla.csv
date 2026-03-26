@@ -1,0 +1,6 @@
+Restriccion,Gasolina_Regular_G1,Gasolina_Premium_G2,Tipo,RHS
+Crudo_A,0.3,0.5,<=,5000
+Crudo_B,0.4,0.2,<=,6000
+Crudo_C,0.3,0.3,<=,4500
+Octanaje_G1_min,87,0,>=,0
+Octanaje_G2_min,0,92,>=,0

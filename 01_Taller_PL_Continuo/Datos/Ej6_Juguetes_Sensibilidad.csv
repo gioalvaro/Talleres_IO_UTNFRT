@@ -1,0 +1,5 @@
+Recurso,Autos_x1,Muñecas_x2,Robots_x3,Tipo,RHS
+Plastico_kg,2,3,1,<=,1200
+Pintura_hrs,1,2,2,<=,800
+Ensamble_hrs,3,1,2,<=,900
+Empaque_hrs,1,1,1,<=,400

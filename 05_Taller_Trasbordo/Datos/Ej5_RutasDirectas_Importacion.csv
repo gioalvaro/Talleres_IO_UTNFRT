@@ -1,0 +1,13 @@
+Desde,Hasta,Costo,Tipo_Nodo,Oferta
+Puerto_1,Deposito_A,10,Origen,1500
+Puerto_1,Deposito_B,14,Origen,1500
+Puerto_1,Tienda_1,25,Origen,1500
+Puerto_2,Deposito_A,8,Origen,1200
+Puerto_2,Deposito_B,11,Origen,1200
+Puerto_2,Tienda_3,20,Origen,1200
+Deposito_A,Tienda_1,6,Trasbordo,
+Deposito_A,Tienda_2,9,Trasbordo,
+Deposito_A,Tienda_3,7,Trasbordo,
+Deposito_B,Tienda_1,8,Trasbordo,
+Deposito_B,Tienda_2,5,Trasbordo,
+Deposito_B,Tienda_3,10,Trasbordo,

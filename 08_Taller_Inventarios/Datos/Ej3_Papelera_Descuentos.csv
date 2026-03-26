@@ -1,0 +1,10 @@
+Rango_inferior,Rango_superior,Precio_unitario
+1,499,5.00
+500,999,4.50
+1000,4999,4.00
+5000,999999,3.50
+
+Parametros_adicionales
+Demanda_anual_D,12000,resmas/anio
+Costo_pedido_K,80,$/pedido
+Tasa_mantenimiento_i,0.25,fraccion_anual

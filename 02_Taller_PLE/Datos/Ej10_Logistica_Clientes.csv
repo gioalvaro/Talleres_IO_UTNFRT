@@ -1,0 +1,6 @@
+Cliente,Demanda,Dist_Norte,Dist_Sur,Dist_Este,Dist_Oeste,Dist_Central
+Cliente_1,200,Norte_5,Sur_12,Este_8,Oeste_15,Central_3
+Cliente_2,350,Norte_10,Sur_7,Este_4,Oeste_9,Central_6
+Cliente_3,150,Norte_18,Sur_3,Este_11,Oeste_6,Central_8
+Cliente_4,280,Norte_8,Sur_14,Este_6,Oeste_4,Central_10
+Cliente_5,420,Norte_6,Sur_9,Este_15,Oeste_11,Central_5

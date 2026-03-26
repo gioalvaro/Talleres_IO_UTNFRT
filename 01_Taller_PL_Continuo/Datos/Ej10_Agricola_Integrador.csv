@@ -1,0 +1,9 @@
+Restriccion,Trigo_x1,Maiz_x2,Soja_x3,Girasol_x4,Alfalfa_x5,Sorgo_x6,Tipo,RHS
+Tierra_Hectareas,1,1,1,1,1,1,<=,500
+Agua_m3,300,400,200,350,250,150,<=,120000
+Mano_Obra_hrs,20,15,25,30,10,18,<=,8000
+Fertilizante_kg,50,40,60,45,30,35,<=,18000
+Min_Trigo,1,0,0,0,0,0,>=,50
+Min_Maiz,0,1,0,0,0,0,>=,40
+Max_Soja,0,0,1,0,0,0,<=,150
+Rotacion,1,1,0,0,-1,-1,>=,0

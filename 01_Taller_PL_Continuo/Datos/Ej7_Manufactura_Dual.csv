@@ -1,0 +1,4 @@
+Recurso,Prod_A_x1,Prod_B_x2,Prod_C_x3,Tipo,RHS
+Materia_Prima_kg,5,3,4,<=,600
+Mano_Obra_hrs,2,4,3,<=,480
+Maquinaria_hrs,3,2,5,<=,540

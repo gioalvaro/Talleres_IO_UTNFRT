@@ -1,0 +1,13 @@
+Periodo,Demanda
+1,300
+2,200
+3,400
+4,150
+5,350
+6,250
+7,100
+8,450
+
+Parametros
+Costo_pedido_K,600,$
+Costo_mantenimiento_h,2,$/unidad/periodo

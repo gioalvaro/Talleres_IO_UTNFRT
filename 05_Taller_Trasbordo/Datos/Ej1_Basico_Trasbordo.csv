@@ -1,0 +1,11 @@
+Desde,Hasta,Costo,Tipo_Nodo_Origen,Oferta,Demanda
+Fabrica_1,Almacen_A,4,Origen,500,
+Fabrica_1,Almacen_B,6,Origen,500,
+Fabrica_2,Almacen_A,5,Origen,400,
+Fabrica_2,Almacen_B,3,Origen,400,
+Almacen_A,Tienda_1,7,Trasbordo,,
+Almacen_A,Tienda_2,4,Trasbordo,,
+Almacen_A,Tienda_3,8,Trasbordo,,
+Almacen_B,Tienda_1,6,Trasbordo,,
+Almacen_B,Tienda_2,9,Trasbordo,,
+Almacen_B,Tienda_3,3,Trasbordo,,

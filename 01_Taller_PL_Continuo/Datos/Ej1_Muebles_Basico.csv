@@ -1,0 +1,4 @@
+Restriccion,Coef_Mesas_x1,Coef_Sillas_x2,Tipo,RHS
+Carpinteria,4,2,<=,240
+Acabado,2,3,<=,180
+Almacenamiento,1,1,<=,80

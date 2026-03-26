@@ -1,0 +1,7 @@
+Parametro,Valor,Unidad
+Demanda_anual_D,10000,unidades/anio
+Costo_pedido_K,150,$/pedido
+Costo_unitario_c,25,$/unidad
+Tasa_mantenimiento_i,0.20,fraccion_anual
+Lead_time_L,8,dias
+Dias_habiles_anio,250,dias

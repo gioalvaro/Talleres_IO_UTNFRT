@@ -1,0 +1,13 @@
+Producto,Demanda_anual,Costo_pedido_K,Costo_unitario_c,Tasa_i
+A,5000,100,20,0.25
+B,3000,150,50,0.25
+C,8000,80,10,0.25
+D,2000,200,80,0.25
+
+Parametros
+Presupuesto_almacen,15000,$
+Espacio_total_m2,500,m2
+Espacio_unitario_A,0.05,m2
+Espacio_unitario_B,0.10,m2
+Espacio_unitario_C,0.03,m2
+Espacio_unitario_D,0.15,m2

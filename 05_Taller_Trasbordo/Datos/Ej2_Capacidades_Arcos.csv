@@ -1,0 +1,11 @@
+Desde,Hasta,Costo,Capacidad,Tipo_Nodo,Oferta
+Planta_1,Centro_A,3,200,Origen,600
+Planta_1,Centro_B,5,300,Origen,600
+Planta_2,Centro_A,4,250,Origen,500
+Planta_2,Centro_B,2,350,Origen,500
+Centro_A,Cliente_1,6,180,Trasbordo,
+Centro_A,Cliente_2,8,150,Trasbordo,
+Centro_A,Cliente_3,5,200,Trasbordo,
+Centro_B,Cliente_1,7,220,Trasbordo,
+Centro_B,Cliente_2,4,180,Trasbordo,
+Centro_B,Cliente_3,9,160,Trasbordo,
