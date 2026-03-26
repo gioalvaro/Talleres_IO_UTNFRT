@@ -181,3 +181,4 @@ Si encontrás errores o tenés sugerencias para mejorar el material:
 
 *Este repositorio es una iniciativa educativa para mejorar la enseñanza y el aprendizaje de Investigación Operativa en la UTN FRT.*
 # Talleres_IO_UTNFRT
+# Talleres_IO_UTNFRT
